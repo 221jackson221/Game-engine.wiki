@@ -1,0 +1,1 @@
+e(txt) - outputs "[ERROR] "..txt in console, I recommend using this in case the error format changes.

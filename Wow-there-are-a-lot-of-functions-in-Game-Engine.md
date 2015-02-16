@@ -1,0 +1,1 @@
+You never release how big the thing you've made is until you're documenting it as fast as possible and it takes 30+ minutes to document just a 1/3 of it

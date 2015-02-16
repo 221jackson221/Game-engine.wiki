@@ -5,3 +5,5 @@ scrolly - How much offset in the y coord. 1 would mean the map is +1, so a pixel
 background - The background color for nonexistent pixels
 textcolor - the textcolor for nonexistent pixels
 text - The text in nonexistant pixels
+
+This is the new format. It offers up to 85% or more reduction in size verses loadMapOld. It cannot, however, be uploaded to Pastebin nor Github.

@@ -1,0 +1,1 @@
+l(txt) - writes txt to console

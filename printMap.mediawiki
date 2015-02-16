@@ -1,0 +1,2 @@
+printMap(map,scrollx,scrolly,bg,tc,text,nativeTerm)
+See  

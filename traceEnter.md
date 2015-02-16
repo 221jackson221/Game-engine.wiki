@@ -1,0 +1,1 @@
+traceEnter(function) - trace enters a function, also adds 1 tab(looks like an indentation) to the next thing outputted in console.

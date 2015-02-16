@@ -1,5 +1,7 @@
 collision(map,x,y,offsetx,offsety,noneIsCollision,ifNothing)
 
+Returns: True if you collide with something
+
 map - The map you want to check
 
 x - The x positon to check

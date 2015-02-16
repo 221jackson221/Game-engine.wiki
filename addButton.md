@@ -1,5 +1,7 @@
 addButton(text,x,y,bgcolor,txtcolor,table)
 
+Returns: The table you put in plus the new button. If you didn't put in a table, it makes one for you.
+
 text- The text on the button
 
 x - The x coord the button will be at

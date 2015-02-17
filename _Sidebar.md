@@ -1,1 +1,0 @@
-In Download more RAM, making faster computers downloadAVirus.com !!! This game is run faster, and to protect against viruses, it will speed up the download!

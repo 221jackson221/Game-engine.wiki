@@ -1,1 +1,1 @@
-consoleInput() - Looks for input to the console input box. Mostly an internet function.
+consoleInput() - Looks for input to the console input box. Mostly an internal function.

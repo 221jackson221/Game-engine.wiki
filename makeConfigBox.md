@@ -34,6 +34,10 @@ x- How much to add to the x scroll
 
 y - How much to add to the y scroll
 
+configBox:draw()
+
+Draws the config box
+
 Adds to the current scroll. If the the current scroll was x 2 y 2 and you did configBox:addScroll(1,1) then it would become X 3 Y 3. You can leave out the X or Y part,for example: configBox:addScroll(nil,1) or config
 Box:addScroll(1)
 

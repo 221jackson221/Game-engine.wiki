@@ -42,6 +42,8 @@ Box:addScroll(1)
 configBox:draw()
 
 Draws the config box
+configBox.check(evt)
+Checks if you've clicked the config box. evt is a table of events. The event MUST be either mouse_click, mouse_scroll, or mouse_up. Returns the number clicked, starting at 0
 
 What's a config box? It's very similar to what you see in a Source game in the keybinds config. It's a list that can scroll up and down, left and right and displays information. 
 Unlike the majority of Game-Engine window functions, this one is object-oriented. I try to keep things you're going to have a lot of as tables containing them all, but things you're rarely going to have more than 1 of object oriented. Game-engine is a mashup of both styles.
